@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="rock-paper-scr.css">
+    <title>Rock-Paper-Scissors</title>
+</head>
+<body>
+    <div class="bg">
+        <h1 class="heading">ROCK-PAPER-SCISSORS</h1>
+        <div class="space">
+            <button class="rockbtn" id="rock">Rock</button>
+            <button class="paperbtn" id="paper">Paper</button>
+            <button class="scissorbtn" id="scissor">Scissors</button>
+        </div>
+        <p class="para" id="para"></p>
+        <div class="row ">
+            <button class="btn hide" id="btn">New Game</button>
+        </div>
+    </div>
+    <script>
+        let rock=document.getElementById("rock");
+        let paper=document.getElementById("paper");
+        let scr=document.getElementById("scissor");
+        let btn=document.getElementById("btn");
+        let para=document.getElementById("para");
+        
+        let choice=["rock","scr","paper"];
+
+        function computerchoice()
+        {
+            return choice[Math.floor(Math.random()* choice.length)];
+        }
+
+        function gamedata()
+        {
+            rock.disabled=true;
+            paper.disabled=true;
+            scr.disabled=true;
+            btn.classList.remove("hide");
+        }
+
+        rock.onclick=function()
+        {
+            let random= computerchoice();
+            if(random==="paper")
+            {
+                para.textContent="Oops,its paper you loss!!";
+                gamedata();
+            }
+            else if(random==="scr")
+            {
+                para.textContent="Wow you won!! scissor lost ";
+                gamedata();
+            }
+            else{
+                para.textContent="Aww!! It's Draw ";
+                gamedata();
+            }
+        }
+        paper.onclick=function()
+        {
+            let random= computerchoice();
+            if(random==="scr")
+            {
+                para.textContent="Oops,its scissor you loss!!";
+                gamedata();
+            }
+            else if(random==="rock")
+            {
+                para.textContent="Wow you won!! rock lost ";
+                gamedata();
+            }
+             else{
+                para.textContent="Aww!! It's Draw ";
+                gamedata();
+            }
+        }
+        scr.onclick=function()
+        {
+            let random= computerchoice();
+            if(random==="rock")
+            {
+                para.textContent="Oops,its rock you loss!!";
+                gamedata();
+            }
+            else if(random==="paper")
+            {
+                para.textContent="Wow you won!! paper lost ";
+                gamedata();
+            }
+             else{
+                para.textContent="Aww!! It's Draw ";
+                gamedata();
+            }
+        }
+        btn.onclick=function()
+        {
+            rock.disabled=false;
+            paper.disabled=false;
+            scr.disabled=false;
+            para.textContent="";
+            btn.classList.add("hide");
+        }
+    </script>
+</body>
+</html>

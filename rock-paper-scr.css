@@ -1,0 +1,83 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.bg{
+    background: linear-gradient(lightblue,lightcyan);
+    height: 100vh;
+    padding: 20px;
+}
+.heading{
+    text-align: center;
+    margin: 30px;
+    font-size: 40px;
+    font-weight: bold;
+}
+.space{
+    display: flex;
+    flex-direction: row;
+    margin: 15px;
+    justify-content: center;
+    align-items: center;
+}
+.rockbtn{
+    background-color: pink;
+    height: 200px;
+    color:black;
+    text-align: center;
+    font-size: 30px;
+    border-radius: 50%;
+    width: 200px;
+    margin: 10px;
+    border: 2px solid cyan;
+}.paperbtn{
+    background-color: grey;
+    height: 200px;
+    border-radius: 50%;
+    color: black;
+    margin: 10px;
+    font-size: 30px;
+    width: 200px;
+    text-align: center;
+    border: 2px solid cyan;
+}.scissorbtn{
+    background-color: rgb(213, 164, 73);
+    height: 200px;
+    color: black;
+    font-size: 30px;
+    border-radius: 50%;
+    margin: 10px;
+    text-align: center;
+    width: 200px;
+    border: 2px solid cyan;
+}
+.btn{
+    color:white;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    background-color: black;
+}
+.hide{
+    display: none;
+}
+.row
+{
+    display: flex;
+    flex-direction: row;
+    margin: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.para{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-size: 30px;
+    font-weight: 500;
+    margin: 10px;
+    padding: 10px;
+}
